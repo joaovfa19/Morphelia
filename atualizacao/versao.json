@@ -1,7 +1,7 @@
 {
- "versao": "0.35.0",
- "arquivo": "morphelia-0.35.0.bin",
- "sha256": "a403c0af23b0364e36979201b6fe087305e88537ec64832447842b3a725cac4b",
+ "versao": "0.35.1",
+ "arquivo": "morphelia-0.35.1.bin",
+ "sha256": "02a8e3eba434065853af9abcd7e531bdd22d4fd0fa636bb2e8fc717395a5d827",
  "casca": 1,
- "notas": "Página de sugestões, página do criador, alfinete no mapa, indicador das memórias que faltam, entrada nova da escola, cena nova e A Foto Rasgada bem mais difícil."
+ "notas": "Chave Pix na página Apoie o criador, além das novidades da 0.35: sugestões, alfinete no mapa, escola refeita e A Foto Rasgada bem mais difícil."
 }

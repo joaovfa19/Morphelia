@@ -1,0 +1,9 @@
+node_modules/
+obra/
+saida/
+chave/
+*.jks
+senha.txt
+ferramentas/windows/app/jogo.html
+ferramentas/android/assets/
+__pycache__/

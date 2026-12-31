@@ -1,7 +1,7 @@
 {
- "versao": "0.35.1",
- "arquivo": "morphelia-0.35.1.bin",
- "sha256": "02a8e3eba434065853af9abcd7e531bdd22d4fd0fa636bb2e8fc717395a5d827",
+ "versao": "0.36.0",
+ "arquivo": "morphelia-0.36.0.bin",
+ "sha256": "2528d166aad24e1ef41a65105d63da72bc4b1da15da477a1b531cdd4df7ff6cc",
  "casca": 1,
- "notas": "Chave Pix na página Apoie o criador, além das novidades da 0.35: sugestões, alfinete no mapa, escola refeita e A Foto Rasgada bem mais difícil."
+ "notas": "Missão principal e secundárias separadas, bússola começa guardada, O Farol mais lento no fim da luta e uma linha vermelha na espada."
 }

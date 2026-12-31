@@ -1,7 +1,7 @@
 {
- "versao": "0.37.1",
- "arquivo": "morphelia-0.37.1.bin",
- "sha256": "88a28a7d2f9d0ec803f70e96f4f58a9a8b4a44ad89a9a754402658025b98a2dd",
+ "versao": "0.37.2",
+ "arquivo": "morphelia-0.37.2.bin",
+ "sha256": "280fd3b206ca8e07833f8f4384f44423849112ffb241b5ff52b98a0ca112c35f",
  "casca": 1,
- "notas": "Quem costurou o coração foi a avó, e a menina da foto mudou"
+ "notas": "Corrige a memória da estrada, que ficava vazia"
 }

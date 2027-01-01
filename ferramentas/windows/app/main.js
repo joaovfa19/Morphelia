@@ -17,7 +17,7 @@ const At=require('./atualiza.js')({dir:path.join(app.getPath('userData'),'atuali
 const pg=(b,s=200)=>new Response(b,{status:s,headers:{'content-type':'text/html; charset=utf-8'}});
 protocol.handle('morphelia',r=>{const u=r.url.split(/[?#]/)[0];return u==URL_&&jogo?pg(jogo):u==ESPERA_?pg(espera(lg[0])):pg('',404)});
 session.defaultSession.setPermissionRequestHandler((w,p,cb)=>cb(false));
-win=new BrowserWindow({width:1280,height:720,minWidth:640,minHeight:360,backgroundColor:'#000',title:'Morphelia',icon:path.join(__dirname,'icone.png'),fullscreen:le().cheia,show:false,webPreferences:{preload:path.join(__dirname,'preload.js'),sandbox:true,spellcheck:false,contextIsolation:true,autoplayPolicy:'no-user-gesture-required'}});
+win=new BrowserWindow({width:1280,height:720,minWidth:640,minHeight:360,backgroundColor:'#000',title:'Morphelia',icon:path.join(__dirname,process.platform=='win32'?'icone.ico':'icone.png'),fullscreen:le().cheia,show:false,webPreferences:{preload:path.join(__dirname,'preload.js'),sandbox:true,spellcheck:false,contextIsolation:true,autoplayPolicy:'no-user-gesture-required'}});
 // a página do jogo não acessa a internet: só a casca, e só para procurar atualização
 win.webContents.session.webRequest.onBeforeRequest({urls:['http://*/*','https://*/*']},(d,cb)=>cb({cancel:d.webContentsId!=null}));
 const avisa=()=>{const v=win.isFullScreen();win.webContents.send('cheia',v);try{fs.writeFileSync(cfg(),JSON.stringify({cheia:v}))}catch(e){}};

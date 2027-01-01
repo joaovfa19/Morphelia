@@ -1,7 +1,7 @@
 {
- "versao": "0.37.2",
- "arquivo": "morphelia-0.37.2.bin",
- "sha256": "280fd3b206ca8e07833f8f4384f44423849112ffb241b5ff52b98a0ca112c35f",
+ "versao": "0.38.0",
+ "arquivo": "morphelia-0.38.0.bin",
+ "sha256": "0c31caf9ffd3710f6cd8815c15caf32c40dc89907f1201b09b70c2675fa96186",
  "casca": 1,
- "notas": "Corrige a memória da estrada, que ficava vazia"
+ "notas": "Diário dos monstros, registro na pausa, cadeados no mapa e a história da Dona Zulmira"
 }

@@ -13,6 +13,7 @@ Não precisa de instalador novo, de APK novo nem da chave.
 1. Suba `version` em `windows/app/package.json`; `versionName` e `versionCode` em `android/AndroidManifest.xml` (0.31.1 = 3101).
 2. No Ubuntu: `apt install aapt apksigner zipalign dalvik-exchange libandroid-23-java default-jdk nsis` e, em `windows/`, `npm i resedit`.
 3. `python3 ferramentas/comum/prepara.py /caminho/jogo.html`
+   O ícone vem de `python3 ferramentas/comum/icones.py`, com um desenho para cada tamanho da barra de tarefas.
 4. `bash ferramentas/windows/monta.sh /caminho/electron-v45.8.3-win32-x64.zip` (baixar das versões oficiais do Electron).
 5. `CHAVE=/caminho/chave bash ferramentas/android/monta.sh`. A pasta `chave/` está no `Morphelia-projeto-e-chave.zip`, guardado pelo João Vitor. **Ela nunca entra neste repositório.**
 6. Envie `ferramentas/saida/Morphelia-Instalador.exe` e `Morphelia.apk` para uma versão nova em Releases, com esses mesmos nomes.
